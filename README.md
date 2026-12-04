@@ -64,4 +64,3 @@ I am looking for remote SOC Tier 1, security technical support and junior detect
 - LinkedIn: [linkedin.com/in/WilliamInCyber](https://linkedin.com/in/WilliamInCyber)
 - GitHub: [github.com/WiLL75G](https://github.com/WiLL75G)
 - X: [x.com/WilliamInCyber](https://x.com/WilliamInCyber)
-- Medium: [@WilliamInCyber](https://medium.com/@WilliamInCyber)
